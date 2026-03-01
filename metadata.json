@@ -1,0 +1,7 @@
+{
+  "name": "ExoSky",
+  "description": "A professional, full-stack AI-native education platform.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
